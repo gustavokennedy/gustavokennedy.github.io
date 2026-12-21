@@ -1,10 +1,11 @@
 title: "renkel.com.br"
+lang: pt-BR
 author: "Gustavo Kennedy Renkel"
 description: "Conteúdo sobre Tecnologia, Marketing e Vendas."
 
 # Email / Social media user names used by the minima theme:
 # All of these are optional and can be removed or commented out
-email: "gustavo@overall.cloud"
+email: "renkelkennedy@gmail.com"
 #twitter_username: "twitteruser"
 github_username: "gustavokennedy"
 #linkedin_username: "linkedinuser"
@@ -19,6 +20,17 @@ github_username: "gustavokennedy"
 ######### Nothing below needs to be changed (unless you know what you're doing) #########
 #########################################################################################
 theme: "minima"
+minima:
+  date_format: "%d/%m/%Y"
+
+# Comentários (Giscus). Ficam desligados até category_id ser preenchido:
+# ative as Discussions no repositório, instale o app do Giscus
+# (https://github.com/apps/giscus) e copie o category_id gerado em https://giscus.app/pt
+giscus:
+  repo: "gustavokennedy/gustavokennedy.github.io"
+  repo_id: "R_kgDOMFe3yg"
+  category: "Announcements"
+  category_id: ""
 
 rss: rss
 
