@@ -7,6 +7,21 @@
   <link rel="icon" type="image/png" sizes="32x32" href="{{ "/favicon-32x32.png" | relative_url }}">
   <link rel="apple-touch-icon" sizes="180x180" href="{{ "/apple-touch-icon.png" | relative_url }}">
   <link rel="stylesheet" href="{{ "/assets/main.css" | relative_url }}">
+  <!-- Menu do topo fixo -->
+  <style>
+    html { scroll-padding-top: 72px; }
+    .site-header { position: sticky; top: 0; z-index: 1000; background-color: #fdfdfd; }
+    @media screen and (max-width: 600px) {
+      .site-header { box-shadow: 0 1px 6px rgba(0, 0, 0, .06); }
+      .site-title { font-size: 22px; }
+      .site-nav { position: static; float: none; border: 0; background: transparent; }
+      .site-nav label[for=nav-trigger] { position: absolute; top: 10px; right: 15px; }
+      .site-nav .trigger { position: absolute; left: 0; right: 0; top: 100%; background-color: #fdfdfd; border-bottom: 1px solid #e8e8e8; box-shadow: 0 6px 12px rgba(0, 0, 0, .08); text-align: left; }
+      .site-nav .page-link { display: block; margin: 0; padding: 14px 15px; border-top: 1px solid #f0f0f0; line-height: 1.4; }
+      .site-nav .page-link:not(:last-child) { margin-right: 0; }
+      .site-nav input ~ .trigger { padding-bottom: 0; }
+    }
+  </style>
   {%- feed_meta -%}
   {%- if jekyll.environment == 'production' and site.google_analytics -%}
     {%- include google-analytics.html -%}
