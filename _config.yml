@@ -8,6 +8,16 @@ description: "Conteúdo sobre Tecnologia, Marketing e Vendas."
 email: "renkelkennedy@gmail.com"
 #twitter_username: "twitteruser"
 github_username: "gustavokennedy"
+
+# SEO e buscadores de IA (jekyll-seo-tag e jekyll-feed)
+url: "https://renkel.com.br"
+logo: "/apple-touch-icon.png"
+social:
+  name: "Gustavo Kennedy Renkel"
+  links:
+    - "https://github.com/gustavokennedy"
+feed:
+  posts_limit: 50
 #linkedin_username: "linkedinuser"
 #facebook_username: username
 #flickr_username: username
