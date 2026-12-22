@@ -1,3 +1,6 @@
+---
+description: "Uma organização governamental não identificada de alto perfil no Sudeste Asiático emergiu como alvo de uma operação de espionagem cibernética \"complexa e de longa duração\" patrocinada pelo Estado..."
+---
 ![Espionagem cibernética apoiada pelo Estado chinês tem como alvo o governo do sudeste asiático](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiM4DNz5tdSeHXIrC4JzPseSDf7tBvSPRxTJEhfQBaB6UsWf38cZ-w0PU9vPd6nMbj_6RwwEdkL9okCR5gHLaMZpmu4pykUKVxLbMMl_9FGVkeLEIQS-LN0wtozjKVhxOJ2GHSBecros2GEWKkPkMI0y2O7XGIcBzj49565q8B6a6Ii9Lyd_9CHg7PDKNW7/s728-rw-e365/net.png)
 
 ## Espionagem cibernética apoiada pelo Estado chinês tem como alvo o governo do sudeste asiático

@@ -13,9 +13,12 @@ github_username: "gustavokennedy"
 url: "https://renkel.com.br"
 logo: "/apple-touch-icon.png"
 social:
-  name: "Gustavo Kennedy Renkel"
   links:
     - "https://github.com/gustavokennedy"
+    - "https://www.linkedin.com/in/gustavokennedy/"
+header_pages:
+  - archive.md
+  - sobre.md
 feed:
   posts_limit: 50
 #linkedin_username: "linkedinuser"

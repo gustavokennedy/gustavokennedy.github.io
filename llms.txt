@@ -12,9 +12,10 @@ Blog pessoal de {{ site.author }}, escrito em português do Brasil. Os posts sã
 ## Posts
 
 {% for post in site.posts -%}
-- [{{ post.title }}]({{ post.url | absolute_url }}) ({{ post.date | date: "%Y-%m-%d" }}): {{ post.excerpt | strip_html | normalize_whitespace | truncate: 220 }}
+- [{{ post.title }}]({{ post.url | absolute_url }}) ({{ post.date | date: "%Y-%m-%d" }}): {{ post.description | default: post.excerpt | strip_html | normalize_whitespace | truncate: 220 }}
 {% endfor %}
 ## Páginas
 
+- [Sobre mim]({{ "/sobre.html" | absolute_url }}): quem é o autor, onde trabalha, contribuições open source e tecnologias.
 - [Arquivo do blog]({{ "/archive.html" | absolute_url }}): todos os posts agrupados por mês.
 - [Feed Atom]({{ "/feed.xml" | absolute_url }}): conteúdo completo dos posts mais recentes.

@@ -1,3 +1,6 @@
+---
+description: "As empresas estão lucrando com a lenta transição para o IPv6."
+---
 # Endereços IP são ouro digital: agora podem ser usados ​​para empréstimos
 
 ![](https://www.securitylab.ru/upload/iblock/ebb/cn97hd9di510g2runck0bervstajuez8.jpg)
