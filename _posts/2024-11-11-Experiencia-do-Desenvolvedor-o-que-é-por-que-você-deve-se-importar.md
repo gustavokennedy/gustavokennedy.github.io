@@ -1,3 +1,6 @@
+---
+description: "Descubra como investir em uma melhor experiência para desenvolvedores os libera para fazer o que é mais importante: criar um ótimo software."
+---
 # Experiência do desenvolvedor: o que é e por que você deve se importar?
 
 ![](https://github.blog/wp-content/uploads/2023/06/1200x630-Blog-Header-No_Text.jpg?w=1200)

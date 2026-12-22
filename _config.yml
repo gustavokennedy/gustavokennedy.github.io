@@ -8,6 +8,19 @@ description: "Conteúdo sobre Tecnologia, Marketing e Vendas."
 email: "renkelkennedy@gmail.com"
 #twitter_username: "twitteruser"
 github_username: "gustavokennedy"
+
+# SEO e buscadores de IA (jekyll-seo-tag e jekyll-feed)
+url: "https://renkel.com.br"
+logo: "/apple-touch-icon.png"
+social:
+  links:
+    - "https://github.com/gustavokennedy"
+    - "https://www.linkedin.com/in/gustavokennedy/"
+header_pages:
+  - archive.md
+  - sobre.md
+feed:
+  posts_limit: 50
 #linkedin_username: "linkedinuser"
 #facebook_username: username
 #flickr_username: username
@@ -41,6 +54,12 @@ kramdown:
 plugins:
   - jekyll-feed
   - jekyll-sitemap
+  - jekyll-paginate
+
+# Paginação da página inicial (10 posts por página)
+paginate: 10
+paginate_path: "/pagina/:num/"
+seo_paginator_message: "Página %<current>s de %<total>s | "
 
 titles_from_headings:
   strip_title: true
