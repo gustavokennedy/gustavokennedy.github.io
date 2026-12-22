@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head>
+  <meta charset="utf-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- Política de segurança: só carrega scripts do próprio site e dos serviços usados (Chart.js, Giscus, GoatCounter) -->
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://cdn.jsdelivr.net https://giscus.app https://gc.zgo.at; style-src 'self' 'unsafe-inline' https://giscus.app; img-src 'self' data: https:; connect-src 'self' https://*.goatcounter.com; frame-src https://giscus.app; font-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'">
+  <meta name="referrer" content="strict-origin-when-cross-origin"><!-- Begin Jekyll SEO tag v2.8.0 -->
+<title>Falha crítica no JSON.parse do Node.js 26 permite derrubar servidores e, em certos cenários, executar código | renkel.com.br</title>
+<meta name="generator" content="Jekyll v3.10.0" />
+<meta property="og:title" content="Falha crítica no JSON.parse do Node.js 26 permite derrubar servidores e, em certos cenários, executar código" />
+<meta name="author" content="Gustavo Kennedy Renkel" />
+<meta property="og:locale" content="pt_BR" />
+<meta name="description" content="Uma vulnerabilidade de corrupção de memória no JSON.parse() afeta todas as versões do Node.js 26 anteriores à 26.15.1. Catalogada como CVE-2026-143945 e com nota CVSS 9.8, ela pode ser disparada por um atacante remoto, sem autenticação, bastando enviar um JSON malformado e muito aninhado a uma aplicação. Não há indício público de exploração, mas quem roda o Node.js 26 deve atualizar e reiniciar os processos." />
+<meta property="og:description" content="Uma vulnerabilidade de corrupção de memória no JSON.parse() afeta todas as versões do Node.js 26 anteriores à 26.15.1. Catalogada como CVE-2026-143945 e com nota CVSS 9.8, ela pode ser disparada por um atacante remoto, sem autenticação, bastando enviar um JSON malformado e muito aninhado a uma aplicação. Não há indício público de exploração, mas quem roda o Node.js 26 deve atualizar e reiniciar os processos." />
+<link rel="canonical" href="https://renkel.com.br/2026/12/20/nodejs-26-json-parse-falha-critica.html" />
+<meta property="og:url" content="https://renkel.com.br/2026/12/20/nodejs-26-json-parse-falha-critica.html" />
+<meta property="og:site_name" content="renkel.com.br" />
+<meta property="og:type" content="article" />
+<meta property="article:published_time" content="2026-12-20T00:00:00+00:00" />
+<meta name="twitter:card" content="summary" />
+<meta property="twitter:title" content="Falha crítica no JSON.parse do Node.js 26 permite derrubar servidores e, em certos cenários, executar código" />
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BlogPosting","author":{"@type":"Person","name":"Gustavo Kennedy Renkel","url":"https://renkel.com.br/sobre.html"},"dateModified":"2026-12-20T00:00:00+00:00","datePublished":"2026-12-20T00:00:00+00:00","description":"Uma vulnerabilidade de corrupção de memória no JSON.parse() afeta todas as versões do Node.js 26 anteriores à 26.15.1. Catalogada como CVE-2026-143945 e com nota CVSS 9.8, ela pode ser disparada por um atacante remoto, sem autenticação, bastando enviar um JSON malformado e muito aninhado a uma aplicação. Não há indício público de exploração, mas quem roda o Node.js 26 deve atualizar e reiniciar os processos.","headline":"Falha crítica no JSON.parse do Node.js 26 permite derrubar servidores e, em certos cenários, executar código","mainEntityOfPage":{"@type":"WebPage","@id":"https://renkel.com.br/2026/12/20/nodejs-26-json-parse-falha-critica.html"},"publisher":{"@type":"Organization","logo":{"@type":"ImageObject","url":"https://renkel.com.br/apple-touch-icon.png"},"name":"Gustavo Kennedy Renkel"},"url":"https://renkel.com.br/2026/12/20/nodejs-26-json-parse-falha-critica.html"}</script>
+<!-- End Jekyll SEO tag -->
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+  <link rel="stylesheet" href="/assets/main.css">
+  <!-- Menu do topo fixo -->
+  <style>
+    html { scroll-padding-top: 72px; }
+    .site-header { position: sticky; top: 0; z-index: 1000; background-color: #fdfdfd; }
+    .site-title { display: inline-flex; align-items: center; gap: 10px; }
+    .site-logo { width: 28px; height: 28px; border-radius: 6px; }
+    @media screen and (max-width: 600px) {
+      .site-header { box-shadow: 0 1px 6px rgba(0, 0, 0, .06); }
+      .site-title { font-size: 22px; }
+      .site-nav { position: static; float: none; border: 0; background: transparent; }
+      .site-nav label[for=nav-trigger] { position: absolute; top: 10px; right: 15px; }
+      .site-nav .trigger { position: absolute; left: 0; right: 0; top: 100%; background-color: #fdfdfd; border-bottom: 1px solid #e8e8e8; box-shadow: 0 6px 12px rgba(0, 0, 0, .08); text-align: left; }
+      .site-nav .page-link { display: block; margin: 0; padding: 14px 15px; border-top: 1px solid #f0f0f0; line-height: 1.4; }
+      .site-nav .page-link:not(:last-child) { margin-right: 0; }
+      .site-nav input ~ .trigger { padding-bottom: 0; }
+    }
+    /* Botão "copiar" nos blocos de código */
+    .bloco-codigo { position: relative; }
+    .copiar-codigo { position: absolute; top: 6px; right: 6px; padding: 3px 9px; font: inherit; font-size: 12px; color: #444; background: #fff; border: 1px solid #ccc; border-radius: 5px; cursor: pointer; opacity: .85; }
+    .copiar-codigo:hover, .copiar-codigo:focus { opacity: 1; }
+  </style><link type="application/atom+xml" rel="alternate" href="https://renkel.com.br/feed.xml" title="renkel.com.br" /><!-- highlight.js support -->
+  <link rel="stylesheet" href="/js/highlightjs/styles/github.css">
+  <link rel="stylesheet" href="/js/highlightjs/styles/ssms.css" />
+
+  <script src="/js/highlightjs/highlight.min.js" defer></script>
+  <script src="/js/highlightjs/languages/plaintext.min.js" defer></script>
+  <script src="/js/highlightjs/languages/powershell.min.js" defer></script>
+  <script src="/js/highlightjs/languages/tsql.min.js" defer></script>
+  <script src="/js/highlightjs/languages/go.min.js" defer></script>
+  <script src="/js/highlightjs/languages/bash.min.js" defer></script>
+  <script src="/js/highlightjs/languages/json.min.js" defer></script>
+  <script src="/js/site.js" defer></script>
+  <!-- end highlight.js support --></head><body><header class="site-header" role="banner">
+
+  <div class="wrapper"><a class="site-title" rel="author" href="/"><img class="site-logo" src="/favicon.svg" alt="" width="28" height="28">renkel.com.br</a><nav class="site-nav">
+        <input type="checkbox" id="nav-trigger" class="nav-trigger" />
+        <label for="nav-trigger">
+          <span class="menu-icon">
+            <svg viewBox="0 0 18 15" width="18px" height="15px">
+              <path d="M18,1.484c0,0.82-0.665,1.484-1.484,1.484H1.484C0.665,2.969,0,2.304,0,1.484l0,0C0,0.665,0.665,0,1.484,0 h15.032C17.335,0,18,0.665,18,1.484L18,1.484z M18,7.516C18,8.335,17.335,9,16.516,9H1.484C0.665,9,0,8.335,0,7.516l0,0 c0-0.82,0.665-1.484,1.484-1.484h15.032C17.335,6.031,18,6.696,18,7.516L18,7.516z M18,13.516C18,14.335,17.335,15,16.516,15H1.484 C0.665,15,0,14.335,0,13.516l0,0c0-0.82,0.665-1.483,1.484-1.483h15.032C17.335,12.031,18,12.695,18,13.516L18,13.516z"/>
+            </svg>
+          </span>
+        </label>
+
+        <div class="trigger"><a class="page-link" href="/archive.html">Arquivo do blog</a><a class="page-link" href="/assuntos.html">Assuntos</a><a class="page-link" href="/busca.html">Buscar</a><a class="page-link" href="/sobre.html">Sobre mim</a></div>
+      </nav></div>
+</header>
+<main class="page-content" aria-label="Content">
+      <div class="wrapper">
+        <link href="/css/override.css" rel="stylesheet" type="text/css">
+<article class="post h-entry" itemscope itemtype="http://schema.org/BlogPosting">
+
+  <header class="post-header">
+    <h1 class="post-title p-name" itemprop="name headline">Falha crítica no JSON.parse do Node.js 26 permite derrubar servidores e, em certos cenários, executar código</h1>
+    <p class="post-meta">
+      <time class="dt-published" datetime="2026-12-20T00:00:00+00:00" itemprop="datePublished">20/12/2026
+      </time>
+      • <span itemprop="author" itemscope itemtype="http://schema.org/Person"><span class="p-author h-card" itemprop="name">Gustavo Kennedy Renkel</span></span>
+      • 4 min de leitura
+      <br><span class="post-tags"><a href="/assunto/seguranca.html" rel="tag">Segurança</a> · <a href="/assunto/desenvolvimento.html" rel="tag">Desenvolvimento</a></span></p>
+  </header>
+
+  <div class="share-links">
+    <style>
+  #share-buttons {display: inline-block; vertical-align: middle;}
+  #share-buttons > a {display: block; position: relative; height: 36px; width: 32px; float: left; text-align: center;}
+  
+  #share-buttons > a.whatsapp > svg {height: 17px; margin-top: 9px; fill: #d5d5d5;}
+  #share-buttons > a.whatsapp:hover > svg {fill: #25D366;}
+</style>
+
+
+
+
+<span style="color: silver;">Compartilhe: </span><div id="share-buttons">
+  <a class="whatsapp" title="Compartilhar no WhatsApp" aria-label="Compartilhar no WhatsApp" href="https://api.whatsapp.com/send?text=Falha+cr%C3%ADtica+no+JSON.parse+do+Node.js+26+permite+derrubar+servidores+e%2C+em+certos+cen%C3%A1rios%2C+executar+c%C3%B3digo%20https%3A%2F%2Frenkel.com.br%2F2026%2F12%2F20%2Fnodejs-26-json-parse-falha-critica.html" target="_blank" rel="noopener">
+    <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg></a>
+</div>
+
+  </div>
+
+  <div class="post-content e-content" itemprop="articleBody">
+    <p>Uma vulnerabilidade de corrupção de memória no <code>JSON.parse()</code> afeta todas as versões do Node.js 26 anteriores à 26.15.1. Catalogada como CVE-2026-143945 e com nota CVSS 9.8, ela pode ser disparada por um atacante remoto, sem autenticação, bastando enviar um JSON malformado e muito aninhado a uma aplicação. Não há indício público de exploração, mas quem roda o Node.js 26 deve atualizar e reiniciar os processos.</p>
+
+<h2 id="o-que-aconteceu">O que aconteceu</h2>
+
+<p>O problema não está em um pacote do npm nem no código das aplicações: ele vive no V8, o motor JavaScript embutido no Node.js. Segundo o aviso do projeto e a cobertura do The Hacker News, o parser, ao rejeitar certos documentos JSON profundamente aninhados, sai por caminhos de erro sem limpar corretamente seu estado interno. O resultado é um uso de memória após a liberação (use-after-free).</p>
+
+<p>O detalhe mais traiçoeiro: o <code>JSON.parse()</code> lança normalmente o <code>SyntaxError</code> esperado, mas o processo continua rodando com a memória corrompida. Capturar o erro com <code>try/catch</code> não desfaz o dano, e o parser de corpo JSON padrão dos frameworks não bloqueia esse tipo de entrada.</p>
+
+<h2 id="quem-é-afetado">Quem é afetado</h2>
+
+<ul>
+  <li><strong>Node.js 26 (LTS):</strong> todas as versões anteriores à 26.15.1, incluindo a 26.15.0.</li>
+  <li><strong>Node.js 27 (alpha):</strong> builds até a 27.0.0-alpha.0.3.0; a correção está na 27.0.0-alpha.0.4.0.</li>
+  <li><strong>Node.js 22 e 24:</strong> não são afetados.</li>
+</ul>
+
+<h2 id="qual-o-risco-real">Qual o risco real</h2>
+
+<p>Qualquer aplicação exposta que receba JSON de fora pode ser derrubada (negação de serviço) sem login. A execução de código é mais restrita: um exploit enviado de forma privada ao projeto e reproduzido pela equipe de segurança do Node.js rodou código no servidor, mas exigiu condições específicas, como um endpoint que devolve os dados recebidos, o binário oficial 26.15.0 e acesso direto à aplicação, sem proxy reverso. Nos testes da equipe, um nginx na frente bloqueou o ataque. Mesmo assim, não dá para contar com isso como defesa: o travamento do processo continua possível.</p>
+
+<p>O aviso credita a descoberta ao pesquisador Tyler Nighswander, em trabalho conjunto com o Claude e a Anthropic Research, sem detalhar o que coube a cada parte. Segundo o The Hacker News, é o segundo problema do trimestre em código embutido no Node.js com potencial de execução remota; o anterior foi uma falha no decodificador Brotli, corrigida em outubro.</p>
+
+<h2 id="linha-do-tempo-e-uma-inconsistência">Linha do tempo (e uma inconsistência)</h2>
+
+<p>A equipe do V8 corrigiu o bug no código-fonte em 1º de outubro, e a 26.15.1 traz o backport. Um relato público (issue 67287 no GitHub) já descrevia o travamento em 6 de novembro, mas foi encerrado quando saíram as versões corrigidas. As fontes divergem sobre a data da versão 26.15.1: o aviso fala em 12 de dezembro, enquanto as notas de release apontam para um dia antes da publicação do aviso, em 17 de dezembro. Vale conferir o aviso oficial.</p>
+
+<h2 id="o-que-fazer">O que fazer</h2>
+
+<ol>
+  <li>Descubra onde o Node.js 26 roda: <code>node --version</code> nos servidores e nas imagens de contêiner.</li>
+  <li>Atualize para a 26.15.1 ou superior (27.0.0-alpha.0.4.0 na linha alpha).</li>
+  <li><strong>Reinicie todos os processos</strong>, inclusive contêineres baseados em imagens base antigas. Atualizar sem reiniciar não corrige nada em execução.</li>
+  <li>Reconstrua imagens Docker com a base atualizada.</li>
+  <li>Se não puder atualizar de imediato, não há contorno oficial. Uma sugestão não aprovada pelo projeto é limitar a profundidade de aninhamento antes de chamar <code>JSON.parse()</code>, mas isso só cobre o gatilho já conhecido.</li>
+  <li>Mantenha proxies reversos e limites de tamanho de requisição como camada extra, sabendo que não substituem a atualização.</li>
+</ol>
+
+<p>Para quem está no Node.js 22 ou 24, nada muda por ora, mas o episódio reforça a importância de acompanhar os avisos do projeto, já que falhas em componentes embutidos como o V8 não aparecem em ferramentas como <code>npm audit</code>.</p>
+
+<p>Fonte: <a href="https://thehackernews.com/2026/12/critical-nodejs-26-jsonparse-flaw-could.html">The Hacker News</a> · <a href="https://nodejs.org/en/blog/vulnerability/december-2026-json-parse-vulnerability">Node.js (aviso oficial)</a></p>
+
+    
+<section class="relacionados" style="margin-top:30px;">
+  <h2>Leia também</h2>
+  <ul><li><a href="/2026/12/21/ghostbroker-darkswordbroker-golpe-investimento-carteiras-cripto.html">GhostBroker e DarkSwordBroker: golpe de investimento falso espalha malware para Android e iPhone contra carteiras cripto</a> <span class="post-meta">21/12/2026</span></li><li><a href="/2026/12/21/fbi-expoe-empresa-falsa-cita-lab-coreia-do-norte.html">FBI expõe a empresa falsa CITA Lab, usada pela Coreia do Norte para infectar engenheiros DevOps de cripto</a> <span class="post-meta">21/12/2026</span></li><li><a href="/2026/12/20/mailbird-instalador-comprometido-malware-windows.html">Instalador oficial do Mailbird para Windows foi comprometido e distribuiu malware</a> <span class="post-meta">20/12/2026</span></li></ul>
+</section>
+    <hr>
+<div class="post_navi"><a class="post_navi-item nav_prev" href="/2026/12/20/minha-estrategia-de-investimentos-fase-1-50-mil.html" title="Minha estratégia de investimentos: rumo aos R$ 50 mil até dezembro de 2027">
+    <div class="post_navi-arrow">&lt;</div><div class="post_navi-label">Post anterior</div><div><span>Minha estratégia de investimentos: rumo aos R$ 50 mil até dezembro de 2027</span></div>
+  </a><a class="post_navi-item nav_next" href="/2026/12/21/fbi-expoe-empresa-falsa-cita-lab-coreia-do-norte.html" title="FBI expõe a empresa falsa CITA Lab, usada pela Coreia do Norte para infectar engenheiros DevOps de cripto">
+    <div class="post_navi-arrow">&gt;</div><div class="post_navi-label">Próximo post</div><div><span>FBI expõe a empresa falsa CITA Lab, usada pela Coreia do Norte para infectar engenheiros DevOps de cripto</span></div>
+  </a></div>
+    <section class="comentarios" style="margin-top:40px;">
+  <h2>Comentários</h2>
+  <script src="https://giscus.app/client.js"
+          data-repo="gustavokennedy/gustavokennedy.github.io"
+          data-repo-id="R_kgDOMFe3yg"
+          data-category="Announcements"
+          data-category-id="DIC_kwDOMFe3ys4DODV-"
+          data-mapping="pathname"
+          data-strict="0"
+          data-reactions-enabled="1"
+          data-emit-metadata="0"
+          data-input-position="bottom"
+          data-theme="preferred_color_scheme"
+          data-lang="pt"
+          data-loading="lazy"
+          crossorigin="anonymous"
+          async>
+  </script>
+</section>
+  </div>
+
+  <a class="u-url" href="/2026/12/20/nodejs-26-json-parse-falha-critica.html" hidden></a>
+</article>
+      </div>
+    </main><footer class="site-footer h-card">
+  <data class="u-url" href="/"></data>
+
+  <div class="wrapper">
+
+    <h2 class="footer-heading">renkel.com.br</h2>
+
+    <div class="footer-col-wrapper">
+      <div class="footer-col footer-col-1">
+        <ul class="contact-list">
+          <li class="p-name">Gustavo Kennedy Renkel</li><li><span class="u-email" data-email-usuario="renkelkennedy" data-email-dominio="gmail.com">renkelkennedy [arroba] gmail.com</span>
+</li></ul>
+      </div>
+
+      <div class="footer-col footer-col-2"><ul class="social-media-list"><li><a href="https://github.com/gustavokennedy"><svg class="svg-icon"><use xlink:href="/assets/minima-social-icons.svg#github"></use></svg> <span class="username">gustavokennedy</span></a></li><li><a href="/feed.xml"><svg class="svg-icon"><use xlink:href="/assets/minima-social-icons.svg#rss"></use></svg> <span>rss</span></a></li></ul>
+</div>
+
+      <div class="footer-col footer-col-3">
+        <p>Notícias e análises sobre segurança da informação, criptomoedas e desenvolvimento de software.</p>
+      </div>
+    </div>
+
+  </div>
+
+</footer>
+</body>
+
+</html>

@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head>
+  <meta charset="utf-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- Política de segurança: só carrega scripts do próprio site e dos serviços usados (Chart.js, Giscus, GoatCounter) -->
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://cdn.jsdelivr.net https://giscus.app https://gc.zgo.at; style-src 'self' 'unsafe-inline' https://giscus.app; img-src 'self' data: https:; connect-src 'self' https://*.goatcounter.com; frame-src https://giscus.app; font-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'">
+  <meta name="referrer" content="strict-origin-when-cross-origin"><!-- Begin Jekyll SEO tag v2.8.0 -->
+<title>Experiência do desenvolvedor: o que é e por que você deve se importar? | renkel.com.br</title>
+<meta name="generator" content="Jekyll v3.10.0" />
+<meta property="og:title" content="Experiência do desenvolvedor: o que é e por que você deve se importar?" />
+<meta name="author" content="Gustavo Kennedy Renkel" />
+<meta property="og:locale" content="pt_BR" />
+<meta name="description" content="Descubra como investir em uma melhor experiência para desenvolvedores os libera para fazer o que é mais importante: criar um ótimo software." />
+<meta property="og:description" content="Descubra como investir em uma melhor experiência para desenvolvedores os libera para fazer o que é mais importante: criar um ótimo software." />
+<link rel="canonical" href="https://renkel.com.br/2024/11/11/Experiencia-do-Desenvolvedor-o-que-%C3%A9-por-que-voc%C3%AA-deve-se-importar.html" />
+<meta property="og:url" content="https://renkel.com.br/2024/11/11/Experiencia-do-Desenvolvedor-o-que-%C3%A9-por-que-voc%C3%AA-deve-se-importar.html" />
+<meta property="og:site_name" content="renkel.com.br" />
+<meta property="og:type" content="article" />
+<meta property="article:published_time" content="2024-11-11T00:00:00+00:00" />
+<meta name="twitter:card" content="summary" />
+<meta property="twitter:title" content="Experiência do desenvolvedor: o que é e por que você deve se importar?" />
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BlogPosting","author":{"@type":"Person","name":"Gustavo Kennedy Renkel","url":"https://renkel.com.br/sobre.html"},"dateModified":"2024-11-11T00:00:00+00:00","datePublished":"2024-11-11T00:00:00+00:00","description":"Descubra como investir em uma melhor experiência para desenvolvedores os libera para fazer o que é mais importante: criar um ótimo software.","headline":"Experiência do desenvolvedor: o que é e por que você deve se importar?","mainEntityOfPage":{"@type":"WebPage","@id":"https://renkel.com.br/2024/11/11/Experiencia-do-Desenvolvedor-o-que-%C3%A9-por-que-voc%C3%AA-deve-se-importar.html"},"publisher":{"@type":"Organization","logo":{"@type":"ImageObject","url":"https://renkel.com.br/apple-touch-icon.png"},"name":"Gustavo Kennedy Renkel"},"url":"https://renkel.com.br/2024/11/11/Experiencia-do-Desenvolvedor-o-que-%C3%A9-por-que-voc%C3%AA-deve-se-importar.html"}</script>
+<!-- End Jekyll SEO tag -->
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+  <link rel="stylesheet" href="/assets/main.css">
+  <!-- Menu do topo fixo -->
+  <style>
+    html { scroll-padding-top: 72px; }
+    .site-header { position: sticky; top: 0; z-index: 1000; background-color: #fdfdfd; }
+    .site-title { display: inline-flex; align-items: center; gap: 10px; }
+    .site-logo { width: 28px; height: 28px; border-radius: 6px; }
+    @media screen and (max-width: 600px) {
+      .site-header { box-shadow: 0 1px 6px rgba(0, 0, 0, .06); }
+      .site-title { font-size: 22px; }
+      .site-nav { position: static; float: none; border: 0; background: transparent; }
+      .site-nav label[for=nav-trigger] { position: absolute; top: 10px; right: 15px; }
+      .site-nav .trigger { position: absolute; left: 0; right: 0; top: 100%; background-color: #fdfdfd; border-bottom: 1px solid #e8e8e8; box-shadow: 0 6px 12px rgba(0, 0, 0, .08); text-align: left; }
+      .site-nav .page-link { display: block; margin: 0; padding: 14px 15px; border-top: 1px solid #f0f0f0; line-height: 1.4; }
+      .site-nav .page-link:not(:last-child) { margin-right: 0; }
+      .site-nav input ~ .trigger { padding-bottom: 0; }
+    }
+    /* Botão "copiar" nos blocos de código */
+    .bloco-codigo { position: relative; }
+    .copiar-codigo { position: absolute; top: 6px; right: 6px; padding: 3px 9px; font: inherit; font-size: 12px; color: #444; background: #fff; border: 1px solid #ccc; border-radius: 5px; cursor: pointer; opacity: .85; }
+    .copiar-codigo:hover, .copiar-codigo:focus { opacity: 1; }
+  </style><link type="application/atom+xml" rel="alternate" href="https://renkel.com.br/feed.xml" title="renkel.com.br" /><!-- highlight.js support -->
+  <link rel="stylesheet" href="/js/highlightjs/styles/github.css">
+  <link rel="stylesheet" href="/js/highlightjs/styles/ssms.css" />
+
+  <script src="/js/highlightjs/highlight.min.js" defer></script>
+  <script src="/js/highlightjs/languages/plaintext.min.js" defer></script>
+  <script src="/js/highlightjs/languages/powershell.min.js" defer></script>
+  <script src="/js/highlightjs/languages/tsql.min.js" defer></script>
+  <script src="/js/highlightjs/languages/go.min.js" defer></script>
+  <script src="/js/highlightjs/languages/bash.min.js" defer></script>
+  <script src="/js/highlightjs/languages/json.min.js" defer></script>
+  <script src="/js/site.js" defer></script>
+  <!-- end highlight.js support --></head><body><header class="site-header" role="banner">
+
+  <div class="wrapper"><a class="site-title" rel="author" href="/"><img class="site-logo" src="/favicon.svg" alt="" width="28" height="28">renkel.com.br</a><nav class="site-nav">
+        <input type="checkbox" id="nav-trigger" class="nav-trigger" />
+        <label for="nav-trigger">
+          <span class="menu-icon">
+            <svg viewBox="0 0 18 15" width="18px" height="15px">
+              <path d="M18,1.484c0,0.82-0.665,1.484-1.484,1.484H1.484C0.665,2.969,0,2.304,0,1.484l0,0C0,0.665,0.665,0,1.484,0 h15.032C17.335,0,18,0.665,18,1.484L18,1.484z M18,7.516C18,8.335,17.335,9,16.516,9H1.484C0.665,9,0,8.335,0,7.516l0,0 c0-0.82,0.665-1.484,1.484-1.484h15.032C17.335,6.031,18,6.696,18,7.516L18,7.516z M18,13.516C18,14.335,17.335,15,16.516,15H1.484 C0.665,15,0,14.335,0,13.516l0,0c0-0.82,0.665-1.483,1.484-1.483h15.032C17.335,12.031,18,12.695,18,13.516L18,13.516z"/>
+            </svg>
+          </span>
+        </label>
+
+        <div class="trigger"><a class="page-link" href="/archive.html">Arquivo do blog</a><a class="page-link" href="/assuntos.html">Assuntos</a><a class="page-link" href="/busca.html">Buscar</a><a class="page-link" href="/sobre.html">Sobre mim</a></div>
+      </nav></div>
+</header>
+<main class="page-content" aria-label="Content">
+      <div class="wrapper">
+        <link href="/css/override.css" rel="stylesheet" type="text/css">
+<article class="post h-entry" itemscope itemtype="http://schema.org/BlogPosting">
+
+  <header class="post-header">
+    <h1 class="post-title p-name" itemprop="name headline">Experiência do desenvolvedor: o que é e por que você deve se importar?</h1>
+    <p class="post-meta">
+      <time class="dt-published" datetime="2024-11-11T00:00:00+00:00" itemprop="datePublished">11/11/2024
+      </time>
+      • <span itemprop="author" itemscope itemtype="http://schema.org/Person"><span class="p-author h-card" itemprop="name">Gustavo Kennedy Renkel</span></span>
+      • 12 min de leitura
+      <br><span class="post-tags"><a href="/assunto/desenvolvimento.html" rel="tag">Desenvolvimento</a></span></p>
+  </header>
+
+  <div class="share-links">
+    <style>
+  #share-buttons {display: inline-block; vertical-align: middle;}
+  #share-buttons > a {display: block; position: relative; height: 36px; width: 32px; float: left; text-align: center;}
+  
+  #share-buttons > a.whatsapp > svg {height: 17px; margin-top: 9px; fill: #d5d5d5;}
+  #share-buttons > a.whatsapp:hover > svg {fill: #25D366;}
+</style>
+
+
+
+
+<span style="color: silver;">Compartilhe: </span><div id="share-buttons">
+  <a class="whatsapp" title="Compartilhar no WhatsApp" aria-label="Compartilhar no WhatsApp" href="https://api.whatsapp.com/send?text=Experi%C3%AAncia+do+desenvolvedor%3A+o+que+%C3%A9+e+por+que+voc%C3%AA+deve+se+importar%3F%20https%3A%2F%2Frenkel.com.br%2F2024%2F11%2F11%2FExperiencia-do-Desenvolvedor-o-que-%25C3%25A9-por-que-voc%25C3%25AA-deve-se-importar.html" target="_blank" rel="noopener">
+    <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg></a>
+</div>
+
+  </div>
+
+  <div class="post-content e-content" itemprop="articleBody">
+    <p>Descubra como investir em uma melhor experiência para desenvolvedores os libera para fazer o que é mais importante: criar um ótimo software.</p>
+
+<p>Jonathan Carter, consultor técnico do CEO da GitHub, costumava odiar passar aspirador. Isso porque seu aspirador ficava no primeiro andar de sua casa e levá-lo para o andar principal era tedioso. Mas quando ele percebeu que podia simplesmente manter o aspirador onde precisava, a tarefa não foi tão difícil. Agora ele passa aspirador dia sim, dia não.</p>
+
+<p>“O mesmo é verdade com a construção de software”, ele diz. “Quando construímos a experiência para capacitar o comportamento desejado naturalmente e sem esforço, obtemos um ótimo resultado.”</p>
+
+<p>É disso que se trata a experiência do desenvolvedor (DevEx). DevEx — às vezes chamado de DevX ou DX — examina como a justaposição de desenvolvedores, processos e ferramentas afeta positiva ou negativamente o desenvolvimento de software. Neste artigo, exploraremos os principais componentes do DevEx e como sua otimização é essencial para o sucesso empresarial.</p>
+
+<p>Vamos começar.</p>
+
+<p>O que é experiência do desenvolvedor?
+DevEx se refere aos sistemas, tecnologia, processo e cultura que influenciam a eficácia do desenvolvimento de software. Ele analisa todos os componentes do ecossistema de um desenvolvedor — do ambiente aos fluxos de trabalho e ferramentas — e pergunta como eles estão contribuindo para a produtividade, satisfação e impacto operacional do desenvolvedor.</p>
+
+<p>“Construir software é como ter um castelo de cartas gigante em nossos cérebros”, diz Idan Gazit, diretor sênior de pesquisa no GitHub. “Pequenas distrações podem derrubá-lo em um instante. O DevEx é, em última análise, sobre como lidamos com esse castelo de cartas.”</p>
+
+<p>Com o DevEx, todos os aspectos da jornada de um desenvolvedor são questionados.</p>
+
+<p>“A ferramenta está dificultando ou facilitando meu trabalho?” Gazit pergunta. “O ambiente está me ajudando a focar? O processo está eliminando maneiras pelas quais posso cometer erros? O sistema está me mantendo no meu fluxo — e me permitindo, com confiança, empilhar minhas cartas cada vez mais alto?”</p>
+
+<p>Além disso, a forma como os desenvolvedores se sentem subjetivamente faz toda a diferença, o que pode ser avaliado por testes de usuários, pesquisas e feedback.</p>
+
+<p>“O DevEx coloca os desenvolvedores no centro e trabalha para entender como eles se sentem e pensam sobre o trabalho que fazem”, diz Eirini Kalliamvakou, pesquisadora da equipe do GitHub. O sentimento do desenvolvedor pode revelar pontos de atrito e fornecer a oportunidade de encontrar correções apropriadas.</p>
+
+<p>“Você não pode melhorar a experiência do desenvolvedor se eles estiverem fora do circuito”, ela diz.</p>
+
+<p>Mais importante, a colaboração é o multiplicador em todo o DevEx. Os desenvolvedores precisam ser capazes de se comunicar e compartilhar facilmente uns com os outros para fazer seu melhor trabalho.
+A fórmula DevEx do GitHub leva em consideração:</p>
+
+<p>Produtividade : quão rápida ou simplesmente uma alteração pode ser feita em uma base de código
+Impacto : quão fácil é passar da ideia à produção
+Satisfação : como o ambiente, os fluxos de trabalho e as ferramentas afetam a felicidade do desenvolvedor
+Otimizar o DevEx significa criar um ambiente colaborativo onde os desenvolvedores podem ser mais produtivos, impactantes e satisfeitos.</p>
+
+<h2 id="qual-é-o-histórico-da-experiência-do-desenvolvedor">Qual é o histórico da experiência do desenvolvedor?</h2>
+
+<p>Embora o DevEx possa parecer uma estratégia lógica para melhorar o desenvolvimento de software, o setor tem sido lento em aplicá-lo.</p>
+
+<p>Nas últimas décadas, os desenvolvedores testemunharam uma explosão de tecnologias, bibliotecas de código aberto, gerenciadores de pacotes, linguagens e serviços — com mais ferramentas, APIs e integrações chegando a cada dia. O resultado é um ecossistema onde quase tudo que os desenvolvedores podem querer ou precisar está na ponta dos dedos.</p>
+
+<p>Mas, como observa a empresa de análise RedMonk, enquanto os desenvolvedores têm acesso a uma quantidade exponencial de tecnologia e ferramentas DevOps — o que produziu um grande grau de inovação e competição — eles estão por conta própria descobrindo como tudo funciona junto. Isso levou a um DevEx fragmentado. Também coloca pressão sobre os desenvolvedores para aprenderem constantemente sobre os produtos mais recentes (ou mesmo apenas como se conectar à API mais recente).</p>
+
+<p>“Precisamos de uma visão holística do que compõe o fluxo de trabalho dos desenvolvedores”, diz Kalliamvakou, do GitHub. “E, uma vez que temos isso, precisamos garantir que a experiência seja colaborativa e suave em cada etapa do caminho.”</p>
+
+<h2 id="por-que-a-experiência-do-desenvolvedor-é-importante">Por que a experiência do desenvolvedor é importante?</h2>
+
+<p>Resumindo, um bom DevEx é importante porque permite que os desenvolvedores criem com mais confiança, gerem maior impacto e se sintam satisfeitos.</p>
+
+<p>Greg Mondello, diretor de produto do GitHub, diz que não é surpresa que o DevEx tenha visto um aumento significativo no investimento nos últimos cinco anos.</p>
+
+<p>“Na maioria dos contextos, a capacidade de desenvolvimento de software é o fator limitante para a inovação”, ele diz. “Portanto, melhorias na eficácia do desenvolvimento de software são inerentemente valiosas.”</p>
+
+<p>Além disso, o desenvolvimento está apenas se tornando mais complexo. Construir software hoje envolve muitas ferramentas, tecnologias e serviços em diferentes provedores, o que exige que os desenvolvedores gerenciem ambientes muito mais intrincados.</p>
+
+<p>Na melhor das hipóteses, um DevEx bem concebido proporciona maior consistência entre ambientes, processos e fluxos de trabalho, ao mesmo tempo que automatiza os processos mais tediosos e manuais.</p>
+
+<p>“Isso permite que empresas com melhor DevEx superem seus concorrentes, independentemente do setor”, diz Mondello.</p>
+
+<p>A pesquisa confirma isso.</p>
+
+<p>De acordo com um relatório da McKinsey, um DevEx melhor pode levar a benefícios extensivos para as organizações, como melhor atração e retenção de funcionários, segurança aprimorada e aumento da produtividade do desenvolvedor. Como tal, o DevEx é importante para todas as empresas — e não apenas para a tecnologia.</p>
+
+<p>“Não importa de qual indústria você faz parte ou em qual geografia você está”, diz Mondello. “Com melhor DevEx, você terá melhores resultados de negócios.”</p>
+
+<p>E a importância do DevEx só continuará a crescer.</p>
+
+<p>De acordo com um instantâneo de oportunidade da Forrester, as equipes podem reduzir o tempo de comercialização e aumentar a receita criando uma maneira mais fácil para os desenvolvedores escreverem código, construírem software e enviarem atualizações aos clientes. Como resultado da melhoria do DevEx:</p>
+
+<p>74% dos entrevistados disseram que podem impulsionar a produtividade dos desenvolvedores
+77% podem reduzir o tempo de colocação no mercado
+85% pode impactar o crescimento da receita
+75% podem atrair e reter melhor os clientes
+82% pode aumentar a satisfação do cliente
+“Acho fascinante como as pessoas ficam ansiosas quando estão paradas em um semáforo”, diz Carter, do GitHub. “Elas não ficam lá por muito tempo. Sim, é uma coisa psicológica que os humanos não gostam de esperar.”</p>
+
+<p>O mesmo vale para a criação de software.</p>
+
+<p>“Um ótimo DevEx encurta a distância entre a intenção e a realidade”, ele diz.</p>
+
+<h2 id="o-que-torna-uma-experiência-de-desenvolvedor-boa">O que torna uma experiência de desenvolvedor boa?</h2>
+
+<p>Um bom DevEx é onde os desenvolvedores “têm as informações de que precisam e podem alternar entre foco e colaboração”, diz Kalliamvakou. “Eles podem concluir tarefas com atraso mínimo.”</p>
+
+<p>Baixo atrito é importante.</p>
+
+<p>“Ou, idealmente, nenhum atrito”, ela observa.</p>
+
+<p>Os desenvolvedores vivenciam muitos tipos de atrito durante seu fluxo de trabalho de ponta a ponta, especialmente se estiverem usando várias ferramentas. De reuniões a solicitações e muitos outros tipos de interrupções, os desenvolvedores geralmente precisam juntar contexto de fontes fragmentadas e desatualizadas, o que dificulta sua capacidade de serem produtivos e escrever código de alta qualidade.</p>
+
+<p>Quais são as principais métricas de experiência do desenvolvedor?
+Infelizmente, atualmente não há métricas padronizadas do setor para medir o DevEx. No entanto, Mondello diz que a estrutura DevOps Research and Assessment (DORA), que mede o desempenho de DevOps de uma organização, pode ser útil. As principais métricas incluem:</p>
+
+<p>Frequência de implantação (DF) : com que frequência uma organização lança novos softwares
+Tempo de espera para mudanças (LT) : o tempo decorrido desde que uma mudança é solicitada ou iniciada até quando ela é implementada
+Tempo médio de recuperação (MTTR) : o tempo médio necessário para se recuperar de uma falha
+Taxa de falha de mudança (CFR) : a porcentagem de mudanças que resultam em uma falha
+No entanto, Carter acredita que boas métricas vão além do DORA. Por exemplo, ele acredita que uma ótima métrica DevEx é o tempo para a primeira contribuição para uma nova contratação. Um bom tempo significa que o novo desenvolvedor obteve todo o contexto de que precisava, além de se sentir fortalecido pela criação de valor, que é o que DevEx significa.</p>
+
+<p>“Nenhuma quantidade de incentivo moral ou de ser amigável compensa o fato de que as pessoas querem se sentir valiosas”, diz Carter. “Desenvolvedores mais felizes é o objetivo. Não há ninguém no mundo que se sinta bem em abrir uma solicitação de pull que fica em uma fila de aprovação por dois dias.”</p>
+
+<p>Da mesma forma, Carter diz que o tempo de resposta do cliente é uma boa métrica. Um tempo de resposta forte indica que a equipe tem o que precisa para se mover rapidamente, ao mesmo tempo em que se sente fortalecida e prestativa.</p>
+
+<p>“Quanto mais pudermos tratar a felicidade do desenvolvedor como uma meta e medir sinais ponderados para garantir que estamos fazendo isso, melhor”, ele diz. “Isso requer abordar cultura, ferramentas e políticas para garantir que as equipes tenham clareza e autonomia.”</p>
+
+<p>Kalliamvakou observa que medir o DevEx ressalta a necessidade de verificar continuamente com os desenvolvedores e ver como eles estão se sentindo. Embora as organizações já saibam como capturar dados de desempenho do sistema para avaliar a eficiência dos processos, a maioria não coleta as opiniões dos desenvolvedores sobre os sistemas que estão usando.</p>
+
+<p>“Como podemos melhorar a experiência dos desenvolvedores sem verificar com eles como é a experiência deles?”, ela pergunta.</p>
+
+<p>Kalliamvakou diz que executar pesquisas periódicas é essencial. Essas pesquisas precisam capturar a satisfação — ou insatisfação — dos desenvolvedores com os sistemas e como é trabalhar com eles diariamente. “Sem essas pesquisas, até mesmo a telemetria mais sofisticada é incompleta e potencialmente enganosa”, diz ela.</p>
+
+<p>Kalliamvakou também alerta que esse trabalho não é opcional. “Organizações que não estão pesquisando seus desenvolvedores sobre produtividade, facilidade de trabalho, etc. ficarão para trás”, ela diz.</p>
+
+<h2 id="quais-são-as-maneiras-de-melhorar-a-experiência-do-desenvolvedor">Quais são as maneiras de melhorar a experiência do desenvolvedor?</h2>
+
+<p>As empresas e equipes de desenvolvimento devem melhorar seu DevEx da mesma forma que melhoram outros espaços de produtos: usando uma estratégia que inclua pesquisa, descoberta, testes de usuários e outros componentes importantes de design.</p>
+
+<p>“Aqui no GitHub, estamos constantemente nos esforçando para reduzir o tempo que nossos desenvolvedores levam para executar seus fluxos de trabalho”, diz Mondello, mencionando como a invenção do pull request pelo GitHub foi um momento crucial na história do DevEx. “Isso significa encontrar maneiras de tornar o processo de construção mais eficiente, otimizar a implantação e ajustar os testes para executar com mais eficácia.”</p>
+
+<p>Ele também acrescenta que o GitHub desempenha um papel de liderança no espaço DevEx: o GitHub é uma empresa de colaboração, antes de tudo, e a colaboração é essencial para o DevEx. Especialmente na era da IA. Com o passar do tempo, a colaboração se tornará cada vez mais importante, pois é a única maneira de garantir que o código gerado pela IA seja sólido.</p>
+
+<p>“Se você melhorar sua colaboração, inevitavelmente melhorará seu DevEx”, diz Mondello.</p>
+
+<p>Kalliamvakou também observa que as organizações precisam entender seu DevEx atual e os pontos de atrito mais críticos.</p>
+
+<p>“A documentação está dispersa e os desenvolvedores têm que gastar energia preciosa para entender o contexto?”, ela pergunta. “Os sistemas de construção demoram muito? Ou são instáveis, deixando seus desenvolvedores frustrados com os atrasos e comportamento inconsistente? Pior de tudo, seus desenvolvedores não conseguem se concentrar?”</p>
+
+<p>Depois que uma organização realiza o trabalho de identificar o atrito, ela precisa simplificar, acelerar ou otimizar os sistemas e processos existentes.</p>
+
+<p>“Mas tenha cuidado!”, diz Kalliamvakou. “Qualquer mudança envolverá compensações, então as empresas precisam monitorar se o DevEx está realmente melhorando ou se o atrito é realmente introduzido por uma intervenção.”</p>
+
+<p>Reduzir o número de reuniões, por exemplo, pode parecer uma ótima ideia para nivelar interrupções. Mas se os desenvolvedores começarem a relatar que sua colaboração é ruim, você pode acabar em um lugar pior do que quando começou.</p>
+
+<p>“Dá muito trabalho abordar o DevEx de forma holística e eficaz”, diz Kalliamvakou. É por isso que muitas organizações criam equipes de DevEx dedicadas a entendê-lo, melhorá-lo e monitorá-lo.</p>
+
+<h2 id="qual-o-papel-da-ia-generativa-na-experiência-do-desenvolvedor">Qual o papel da IA generativa na experiência do desenvolvedor?</h2>
+
+<p>Não há dúvida de que a IA generativa é o futuro do DevEx, pois permite que os desenvolvedores escrevam códigos de alta qualidade com mais rapidez.</p>
+
+<p>“À medida que os modelos melhoram e mais funcionalidades são criadas em torno de como os desenvolvedores trabalham, podemos esperar que a IA sugira fluxos de trabalho inteiros”, diz Kalliamvakou, além das sugestões de código e solicitação de pull que eles já fornecem. “A IA pode remover grandes interrupções, atrasos e carga cognitiva que os desenvolvedores tinham que suportar anteriormente.”</p>
+
+<p>Mondello concorda.</p>
+
+<p>“A IA generativa desbloqueará o potencial para que os desenvolvedores pulem grandes quantidades do processo de desenvolvimento de software”, ele diz. “Em vez de focar apenas em eliminar trabalho ou atrito, o DevEx se concentrará em encontrar maneiras de permitir que os desenvolvedores façam grandes avanços em seus fluxos de trabalho de desenvolvimento.”</p>
+
+<p>No entanto, com a habilitação de um código mais rápido, as empresas também precisarão determinar maneiras de acelerar seus processos de construção e teste e melhorar seus pipelines gerais para produção.</p>
+
+<p>Mondello destaca o impacto que está sendo causado pelo produto de IA generativa do GitHub, o GitHub Copilot .</p>
+
+<p>“Desenvolveremos nosso sucesso com o GitHub Copilot à medida que moldamos o GitHub Copilot X e trazemos IA generativa para todo o ciclo de vida de desenvolvimento de software”, diz ele.</p>
+
+<h2 id="o-resultado-final">O resultado final</h2>
+
+<p>Nos ambientes de engenharia de hoje, o DevEx é um dos aspectos mais importantes para inovar rapidamente e atingir objetivos de negócios. A felicidade e o empoderamento do desenvolvedor são essenciais para o sucesso do software, independentemente do setor ou nicho — e só continuarão a se tornar mais importantes com o tempo.</p>
+
+    
+<section class="relacionados" style="margin-top:30px;">
+  <h2>Leia também</h2>
+  <ul><li><a href="/2026/12/20/nodejs-26-json-parse-falha-critica.html">Falha crítica no JSON.parse do Node.js 26 permite derrubar servidores e, em certos cenários, executar código</a> <span class="post-meta">20/12/2026</span></li><li><a href="/2026/12/19/redis-invasao-github-actions-chave-de-assinatura.html">Redis sofre invasão na infraestrutura de build e tem chave de assinatura de pacotes roubada</a> <span class="post-meta">19/12/2026</span></li><li><a href="/2026/12/16/hackers-comprometeram-4300-repositorios-internos-do-github.html">Em maio de 2026, hackers comprometeram 4.300 repositórios internos do GitHub</a> <span class="post-meta">16/12/2026</span></li></ul>
+</section>
+    <hr>
+<div class="post_navi"><a class="post_navi-item nav_prev" href="/2024/10/30/Jailbreak-do-ChatGPT-usando-emoji-e-instru%C3%A7%C3%B5es-hexadecimais.html" title="Pesquisador demonstra jailbreak do ChatGPT usando emoji e instruções hexadecimais">
+    <div class="post_navi-arrow">&lt;</div><div class="post_navi-label">Post anterior</div><div><span>Pesquisador demonstra jailbreak do ChatGPT usando emoji e instruções hexadecimais</span></div>
+  </a><a class="post_navi-item nav_next" href="/2025/03/13/enderecos-IP-sao-ouro-digital-podem-ser-usados-para-emprestimos.html" title="Endereços IP são ouro digital: agora podem ser usados para empréstimos">
+    <div class="post_navi-arrow">&gt;</div><div class="post_navi-label">Próximo post</div><div><span>Endereços IP são ouro digital: agora podem ser usados para empréstimos</span></div>
+  </a></div>
+    <section class="comentarios" style="margin-top:40px;">
+  <h2>Comentários</h2>
+  <script src="https://giscus.app/client.js"
+          data-repo="gustavokennedy/gustavokennedy.github.io"
+          data-repo-id="R_kgDOMFe3yg"
+          data-category="Announcements"
+          data-category-id="DIC_kwDOMFe3ys4DODV-"
+          data-mapping="pathname"
+          data-strict="0"
+          data-reactions-enabled="1"
+          data-emit-metadata="0"
+          data-input-position="bottom"
+          data-theme="preferred_color_scheme"
+          data-lang="pt"
+          data-loading="lazy"
+          crossorigin="anonymous"
+          async>
+  </script>
+</section>
+  </div>
+
+  <a class="u-url" href="/2024/11/11/Experiencia-do-Desenvolvedor-o-que-%C3%A9-por-que-voc%C3%AA-deve-se-importar.html" hidden></a>
+</article>
+      </div>
+    </main><footer class="site-footer h-card">
+  <data class="u-url" href="/"></data>
+
+  <div class="wrapper">
+
+    <h2 class="footer-heading">renkel.com.br</h2>
+
+    <div class="footer-col-wrapper">
+      <div class="footer-col footer-col-1">
+        <ul class="contact-list">
+          <li class="p-name">Gustavo Kennedy Renkel</li><li><span class="u-email" data-email-usuario="renkelkennedy" data-email-dominio="gmail.com">renkelkennedy [arroba] gmail.com</span>
+</li></ul>
+      </div>
+
+      <div class="footer-col footer-col-2"><ul class="social-media-list"><li><a href="https://github.com/gustavokennedy"><svg class="svg-icon"><use xlink:href="/assets/minima-social-icons.svg#github"></use></svg> <span class="username">gustavokennedy</span></a></li><li><a href="/feed.xml"><svg class="svg-icon"><use xlink:href="/assets/minima-social-icons.svg#rss"></use></svg> <span>rss</span></a></li></ul>
+</div>
+
+      <div class="footer-col footer-col-3">
+        <p>Notícias e análises sobre segurança da informação, criptomoedas e desenvolvimento de software.</p>
+      </div>
+    </div>
+
+  </div>
+
+</footer>
+</body>
+
+</html>
