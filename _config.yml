@@ -59,6 +59,7 @@ plugins:
 # Paginação da página inicial (10 posts por página)
 paginate: 10
 paginate_path: "/pagina/:num/"
+seo_paginator_message: "Página %<current>s de %<total>s | "
 
 titles_from_headings:
   strip_title: true
