@@ -1,3 +1,6 @@
+---
+tags: [Investimentos]
+---
 # Minha estratégia de investimentos: rumo aos R$ 50 mil até dezembro de 2027
 
 Resolvi abrir aqui no blog como estou organizando meus investimentos. A ideia é simples: uma primeira meta de R$ 50 mil, dividida em cinco partes de R$ 10 mil, cada uma com um papel diferente: primeiro a reserva de emergência e, depois dela, as outras quatro ao mesmo tempo. Todo mês vou publicar aqui quanto consegui aplicar, para acompanhar a evolução em público. Escrever sobre isso me obriga a manter a disciplina, e talvez ajude quem está começando do mesmo ponto.

@@ -1,10 +1,8 @@
 ---
 description: "Descubra como investir em uma melhor experiência para desenvolvedores os libera para fazer o que é mais importante: criar um ótimo software."
+tags: [Desenvolvimento]
 ---
 # Experiência do desenvolvedor: o que é e por que você deve se importar?
-
-![](https://github.blog/wp-content/uploads/2023/06/1200x630-Blog-Header-No_Text.jpg?w=1200)
-
 Descubra como investir em uma melhor experiência para desenvolvedores os libera para fazer o que é mais importante: criar um ótimo software.
 
 Jonathan Carter, consultor técnico do CEO da GitHub, costumava odiar passar aspirador. Isso porque seu aspirador ficava no primeiro andar de sua casa e levá-lo para o andar principal era tedioso. Mas quando ele percebeu que podia simplesmente manter o aspirador onde precisava, a tarefa não foi tão difícil. Agora ele passa aspirador dia sim, dia não.
@@ -31,9 +29,6 @@ Além disso, a forma como os desenvolvedores se sentem subjetivamente faz toda a
 “Você não pode melhorar a experiência do desenvolvedor se eles estiverem fora do circuito”, ela diz.
 
 Mais importante, a colaboração é o multiplicador em todo o DevEx. Os desenvolvedores precisam ser capazes de se comunicar e compartilhar facilmente uns com os outros para fazer seu melhor trabalho.
-
-![](https://github.blog/wp-content/uploads/2023/06/image2-1.png?w=700)
-
 A fórmula DevEx do GitHub leva em consideração:
 
 Produtividade : quão rápida ou simplesmente uma alteração pode ser feita em uma base de código
@@ -141,7 +136,7 @@ Reduzir o número de reuniões, por exemplo, pode parecer uma ótima ideia para 
 
 “Dá muito trabalho abordar o DevEx de forma holística e eficaz”, diz Kalliamvakou. É por isso que muitas organizações criam equipes de DevEx dedicadas a entendê-lo, melhorá-lo e monitorá-lo.
 
-## Qual o papel da IA ​​generativa na experiência do desenvolvedor?
+## Qual o papel da IA generativa na experiência do desenvolvedor?
 
 Não há dúvida de que a IA generativa é o futuro do DevEx, pois permite que os desenvolvedores escrevam códigos de alta qualidade com mais rapidez.
 

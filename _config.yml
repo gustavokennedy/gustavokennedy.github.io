@@ -1,7 +1,7 @@
 title: "renkel.com.br"
 lang: pt-BR
 author: "Gustavo Kennedy Renkel"
-description: "Conteúdo sobre Tecnologia, Marketing e Vendas."
+description: "Notícias e análises sobre segurança da informação, criptomoedas e desenvolvimento de software."
 
 # Email / Social media user names used by the minima theme:
 # All of these are optional and can be removed or commented out
@@ -18,6 +18,8 @@ social:
     - "https://www.linkedin.com/in/gustavokennedy/"
 header_pages:
   - archive.md
+  - assuntos.md
+  - busca.md
   - sobre.md
 feed:
   posts_limit: 50
@@ -64,10 +66,3 @@ seo_paginator_message: "Página %<current>s de %<total>s | "
 titles_from_headings:
   strip_title: true
   collections: true
-
-defaults:
-  - scope:
-      path: ""
-      type: post
-    values:
-      tags: Other

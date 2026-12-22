@@ -1,3 +1,6 @@
+---
+tags: [Segurança]
+---
 # Nova vulnerabilidade OpenSSH pode levar ao RCE como root em sistemas Linux
 
 Os mantenedores do OpenSSH lançaram atualizações de segurança para conter uma falha crítica de segurança que pode resultar na execução remota de código não autenticado com privilégios de root em sistemas Linux baseados em glibc.
@@ -6,11 +9,11 @@ A vulnerabilidade, codinome regreSSHion, recebeu o identificador CVE CVE-2024-63
 
 "A vulnerabilidade, que é uma condição de corrida do manipulador de sinais no servidor do OpenSSH (sshd), permite execução remota de código (RCE) não autenticada como root em sistemas Linux baseados em glibc", disse Bharat Jogi, diretor sênior da unidade de pesquisa de ameaças da Qualys, em uma divulgação publicada hoje. "Essa condição de corrida afeta o sshd em sua configuração padrão."
 
-A empresa de segurança cibernética disse ter identificado nada menos que 14 milhões de instâncias de servidores OpenSSH potencialmente vulneráveis ​​expostas à internet, acrescentando que se trata de uma regressão de uma falha de 18 anos já corrigida, rastreada como CVE-2006-5051 , com o problema restabelecido em outubro de 2020 como parte da versão 8.5p1 do OpenSSH.
+A empresa de segurança cibernética disse ter identificado nada menos que 14 milhões de instâncias de servidores OpenSSH potencialmente vulneráveis expostas à internet, acrescentando que se trata de uma regressão de uma falha de 18 anos já corrigida, rastreada como CVE-2006-5051 , com o problema restabelecido em outubro de 2020 como parte da versão 8.5p1 do OpenSSH.
 
 "A exploração bem-sucedida foi demonstrada em sistemas Linux/glibc de 32 bits com [ randomização do layout do espaço de endereço ]", disse o OpenSSH em um aviso. "Em condições de laboratório, o ataque requer em média 6-8 horas de conexões contínuas até o máximo que o servidor aceitará."
 
-A vulnerabilidade afeta versões entre 8.5p1 e 9.7p1. Versões anteriores a 4.4p1 também são vulneráveis ​​ao bug de condição de corrida, a menos que sejam corrigidas para CVE-2006-5051 e CVE-2008-4109 . Vale a pena notar que os sistemas OpenBSD não são afetados, pois incluem um mecanismo de segurança que bloqueia a falha.
+A vulnerabilidade afeta versões entre 8.5p1 e 9.7p1. Versões anteriores a 4.4p1 também são vulneráveis ao bug de condição de corrida, a menos que sejam corrigidas para CVE-2006-5051 e CVE-2008-4109 . Vale a pena notar que os sistemas OpenBSD não são afetados, pois incluem um mecanismo de segurança que bloqueia a falha.
 
 É provável que a falha de segurança também afete o macOS e o Windows, embora sua explorabilidade nessas plataformas ainda não tenha sido confirmada e exija mais análises.
 Especificamente, a Qualys descobriu que se um cliente não for autenticado em 120 segundos (uma configuração definida pelo LoginGraceTime), o manipulador SIGALRM do sshd será chamado de forma assíncrona, de uma maneira que não é segura para sinais assíncronos.

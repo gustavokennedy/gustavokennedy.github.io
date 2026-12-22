@@ -17,5 +17,6 @@ Blog pessoal de {{ site.author }}, escrito em português do Brasil. Os posts sã
 ## Páginas
 
 - [Sobre mim]({{ "/sobre.html" | absolute_url }}): quem é o autor, onde trabalha, contribuições open source e tecnologias.
+- [Assuntos]({{ "/assuntos.html" | absolute_url }}): posts organizados por tema.
 - [Arquivo do blog]({{ "/archive.html" | absolute_url }}): todos os posts agrupados por mês.
 - [Feed Atom]({{ "/feed.xml" | absolute_url }}): conteúdo completo dos posts mais recentes.

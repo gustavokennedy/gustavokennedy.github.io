@@ -1,3 +1,6 @@
+---
+tags: [IA, Tecnologia]
+---
 # Amazon diz que gastará US$ 230 milhões em startups generativas de IA
 
 A Amazon afirma que comprometerá até US$ 230 milhões para startups que criem aplicativos generativos baseados em IA.

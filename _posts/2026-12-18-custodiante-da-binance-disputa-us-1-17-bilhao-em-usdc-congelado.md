@@ -1,3 +1,6 @@
+---
+tags: [Cripto]
+---
 # Custodiante da Binance vai à Justiça dos EUA para recuperar US$ 1,17 bilhão em USDC congelado após o hack de outubro
 
 A Nest Clearing and Custody Limited (NCCL), empresa que cuida de compensação, liquidação e custódia de ativos da Binance, entrou com uma ação na Justiça dos Estados Unidos para contestar o confisco de cerca de US$ 1,17 bilhão em USDC congelados depois do ataque de 29 de outubro contra a exchange. O caso é um desdobramento do roubo atribuído à Coreia do Norte, que já comentamos no post sobre o recorde de US$ 7,4 bilhões roubados em 2026.

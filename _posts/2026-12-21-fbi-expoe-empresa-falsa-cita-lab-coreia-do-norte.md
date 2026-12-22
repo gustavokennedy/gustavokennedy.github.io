@@ -1,3 +1,6 @@
+---
+tags: [Segurança, Cripto]
+---
 # FBI expõe a empresa falsa CITA Lab, usada pela Coreia do Norte para infectar engenheiros DevOps de cripto
 
 O FBI divulgou um alerta sobre uma campanha de engenharia social do grupo norte-coreano TraderTraitor (também chamado de Jade Sleet, Slow Pisces e UNC4899). Para chegar a engenheiros de infraestrutura de empresas blockchain, os atacantes montaram uma firma de fachada, a "CITA Lab", e usaram falsas vagas de emprego para fazer as vítimas executarem malware. Segundo reportagem da Bloomberg citada pelo The Hacker News, um engenheiro de software da Binance foi atraído por essa mesma isca, o que antecedeu o roubo de cerca de US$ 6,3 bilhões da exchange em outubro.

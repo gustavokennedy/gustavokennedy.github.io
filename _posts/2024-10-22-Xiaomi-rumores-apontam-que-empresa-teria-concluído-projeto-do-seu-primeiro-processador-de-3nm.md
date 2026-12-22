@@ -1,3 +1,6 @@
+---
+tags: [Tecnologia]
+---
 # Xiaomi: rumores apontam que empresa teria concluído projeto do seu primeiro processador de 3nm
 
 Em 2017, a Xiaomi deu seu primeiro passo no mercado de chips ao lançar o Mi 5c com o processador proprietário ‘Surge S1’. Em fevereiro deste ano, após sete anos de aparente inatividade no segmento, a empresa voltou a ser assunto, com rumores indicando o desenvolvimento de um novo chip.

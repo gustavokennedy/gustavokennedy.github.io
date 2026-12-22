@@ -1,3 +1,6 @@
+---
+tags: [Tecnologia]
+---
 ## Terra Vision vs Google Earth – Batalha Bilionária
 
 Na serie da Netflix, Batalha Bilionária: o caso Google Earth conta a história da ferramenta revolucionária de mapas.

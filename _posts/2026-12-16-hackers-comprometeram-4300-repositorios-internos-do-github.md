@@ -1,3 +1,6 @@
+---
+tags: [Segurança, Desenvolvimento]
+---
 # Em maio de 2026, hackers comprometeram 4.300 repositórios internos do GitHub
 
 Especialistas do GitHub concluíram a investigação sobre o ciberataque sofrido pela infraestrutura da empresa em maio. Descobriu-se que os invasores comprometeram aproximadamente 4.300 repositórios internos do GitHub, e não os 3.800 relatados anteriormente. Além disso, os hackers obtiveram dados de alguns clientes corporativos da plataforma.

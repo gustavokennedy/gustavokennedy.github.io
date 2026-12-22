@@ -1,10 +1,8 @@
 ---
 description: "As empresas estão lucrando com a lenta transição para o IPv6."
+tags: [Tecnologia]
 ---
-# Endereços IP são ouro digital: agora podem ser usados ​​para empréstimos
-
-![](https://www.securitylab.ru/upload/iblock/ebb/cn97hd9di510g2runck0bervstajuez8.jpg)
-
+# Endereços IP são ouro digital: agora podem ser usados para empréstimos
 As empresas estão lucrando com a lenta transição para o IPv6.
 
 A IPv4.Global, empresa especializada em negociação de endereços IPv4, lançou um novo serviço: agora, proprietários de endereços IPv4 públicos podem usar IP como garantia para obter empréstimos. A mudança dá continuidade a uma tendência iniciada pela operadora Cogent, que em 2024 títulos de dívida emitidos no valor de US$ 206 milhões, garantidos por ativos na forma de endereços IP.

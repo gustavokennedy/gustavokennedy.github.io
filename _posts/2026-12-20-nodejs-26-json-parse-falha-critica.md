@@ -1,3 +1,6 @@
+---
+tags: [Segurança, Desenvolvimento]
+---
 # Falha crítica no JSON.parse do Node.js 26 permite derrubar servidores e, em certos cenários, executar código
 
 Uma vulnerabilidade de corrupção de memória no `JSON.parse()` afeta todas as versões do Node.js 26 anteriores à 26.15.1. Catalogada como CVE-2026-143945 e com nota CVSS 9.8, ela pode ser disparada por um atacante remoto, sem autenticação, bastando enviar um JSON malformado e muito aninhado a uma aplicação. Não há indício público de exploração, mas quem roda o Node.js 26 deve atualizar e reiniciar os processos.

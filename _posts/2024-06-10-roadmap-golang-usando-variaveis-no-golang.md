@@ -1,5 +1,7 @@
-
-# Roadmap Golang: Váriaveis no Go
+---
+tags: [Desenvolvimento]
+---
+# Roadmap Golang: Variáveis no Go
 
 O Golang, ou simplesmente Go, é uma linguagem de programação criada pelo Google em 2007. Foi projetada para ser simples, eficiente e altamente concorrente. Neste artigo, quero explicar e entender melhor as variáveis.
 
