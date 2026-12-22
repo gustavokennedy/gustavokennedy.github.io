@@ -61,6 +61,11 @@ plugins:
 # Paginação da página inicial (10 posts por página)
 paginate: 10
 paginate_path: "/pagina/:num/"
+show_excerpts: true
+
+# Estatísticas de visitas (GoatCounter, sem cookies): preencha com o código da conta, ex.: "renkel"
+goatcounter: ""
+
 seo_paginator_message: "Página %<current>s de %<total>s | "
 
 titles_from_headings:

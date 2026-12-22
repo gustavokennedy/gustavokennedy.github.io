@@ -37,6 +37,6 @@ Também atuo na [Overall.Cloud](https://overall.cloud) e tenho experiência em d
 
 ## Contato
 
-- E-mail: [renkelkennedy@gmail.com](mailto:renkelkennedy@gmail.com)
+- E-mail: {% include email.html %}
 - LinkedIn: [linkedin.com/in/gustavokennedy](https://www.linkedin.com/in/gustavokennedy/)
 - GitHub: [github.com/gustavokennedy](https://github.com/gustavokennedy)

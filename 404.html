@@ -1,0 +1,23 @@
+---
+layout: page
+title: Página não encontrada
+permalink: /404.html
+sitemap: false
+---
+
+<p>O endereço que você abriu não existe ou mudou de lugar. Talvez a busca ajude:</p>
+
+<form action="{{ '/busca.html' | relative_url }}" method="get" role="search" style="display:flex;gap:8px;margin:16px 0 28px;">
+  <label for="busca-404" style="position:absolute;left:-9999px;">Buscar no blog</label>
+  <input id="busca-404" name="q" type="search" placeholder="Buscar no blog" style="flex:1;padding:10px 12px;font:inherit;border:1px solid #ccc;border-radius:6px;">
+  <button type="submit" style="padding:10px 16px;font:inherit;border:0;border-radius:6px;background:#2a7ae2;color:#fff;cursor:pointer;">Buscar</button>
+</form>
+
+<h2>Posts recentes</h2>
+<ul>
+  {%- for post in site.posts limit: 5 %}
+  <li><a href="{{ post.url | relative_url }}">{{ post.title }}</a></li>
+  {%- endfor %}
+</ul>
+
+<p>Você também pode ver o <a href="{{ '/archive.html' | relative_url }}">arquivo do blog</a> ou a lista de <a href="{{ '/assuntos.html' | relative_url }}">assuntos</a>.</p>

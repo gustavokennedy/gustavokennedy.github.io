@@ -1,0 +1,3 @@
+{%- comment -%} E-mail protegido contra robôs de spam. Uso: {% include email.html texto="e-mail" %} (sem texto, mostra o endereço). {%- endcomment -%}
+{%- assign partes = site.email | split: "@" -%}
+<span class="{{ include.classe }}" data-email-usuario="{{ partes[0] }}" data-email-dominio="{{ partes[1] }}"{% if include.texto %} data-email-texto="{{ include.texto }}"{% endif %}>{% if include.texto %}{{ include.texto }}{% else %}{{ partes[0] }} [arroba] {{ partes[1] }}{% endif %}</span>

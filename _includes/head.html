@@ -2,6 +2,9 @@
   <meta charset="utf-8">
   <meta http-equiv="X-UA-Compatible" content="IE=edge">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- Política de segurança: só carrega scripts do próprio site e dos serviços usados (Chart.js, Giscus, GoatCounter) -->
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://cdn.jsdelivr.net https://giscus.app https://gc.zgo.at; style-src 'self' 'unsafe-inline' https://giscus.app; img-src 'self' data: https:; connect-src 'self' https://*.goatcounter.com; frame-src https://giscus.app; font-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
   {%- seo -%}
   <link rel="icon" type="image/svg+xml" href="{{ "/favicon.svg" | relative_url }}">
   <link rel="icon" type="image/png" sizes="32x32" href="{{ "/favicon-32x32.png" | relative_url }}">
@@ -23,6 +26,10 @@
       .site-nav .page-link:not(:last-child) { margin-right: 0; }
       .site-nav input ~ .trigger { padding-bottom: 0; }
     }
+    /* Botão "copiar" nos blocos de código */
+    .bloco-codigo { position: relative; }
+    .copiar-codigo { position: absolute; top: 6px; right: 6px; padding: 3px 9px; font: inherit; font-size: 12px; color: #444; background: #fff; border: 1px solid #ccc; border-radius: 5px; cursor: pointer; opacity: .85; }
+    .copiar-codigo:hover, .copiar-codigo:focus { opacity: 1; }
   </style>
   {%- feed_meta -%}
   {%- if jekyll.environment == 'production' and site.google_analytics -%}
@@ -33,12 +40,11 @@
   <link rel="stylesheet" href="/js/highlightjs/styles/github.css">
   <link rel="stylesheet" href="/js/highlightjs/styles/ssms.css" />
 
-  <script type="text/javascript" src="/js/highlightjs/highlight.min.js"></script>
-
-  <script type="text/javascript" src="/js/highlightjs/languages/plaintext.min.js"></script>
-  <script type="text/javascript" src="/js/highlightjs/languages/powershell.min.js"></script>
-  <script type="text/javascript" src="/js/highlightjs/languages/tsql.min.js"></script>
-
-  <script type="text/javascript"> hljs.highlightAll(); </script>
+  <script src="/js/highlightjs/highlight.min.js" defer></script>
+  <script src="/js/highlightjs/languages/plaintext.min.js" defer></script>
+  <script src="/js/highlightjs/languages/powershell.min.js" defer></script>
+  <script src="/js/highlightjs/languages/tsql.min.js" defer></script>
+  <script src="/js/site.js" defer></script>
   <!-- end highlight.js support -->
+  {%- include analytics.html -%}
 </head>
