@@ -24,7 +24,7 @@ layout: default
           </a>
         </h3>
         {%- if site.show_excerpts -%}
-          {{ post.excerpt }}
+          <p>{{ post.description | default: post.excerpt | strip_html | normalize_whitespace | truncate: 200 }}</p>
         {%- endif -%}
       </li>
       {%- endfor -%}
