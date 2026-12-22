@@ -11,8 +11,10 @@ layout: default
 
   {%- if site.posts.size > 0 -%}
     <h2 class="post-list-heading">{{ page.list_title | default: "Posts recentes" }}</h2>
+    {%- assign lista = site.posts -%}
+    {%- if paginator -%}{%- assign lista = paginator.posts -%}{%- endif %}
     <ul class="post-list">
-      {%- for post in site.posts -%}
+      {%- for post in lista -%}
       <li>
         {%- assign date_format = site.minima.date_format | default: "%b %-d, %Y" -%}
         <span class="post-meta">{{ post.date | date: date_format }}</span>
@@ -27,6 +29,24 @@ layout: default
       </li>
       {%- endfor -%}
     </ul>
+
+    {%- if paginator and paginator.total_pages > 1 %}
+    <nav class="paginacao" aria-label="Paginação" style="display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;margin:30px 0;">
+      <span>{%- if paginator.previous_page -%}<a href="{{ paginator.previous_page_path | relative_url }}">← Mais recentes</a>{%- endif -%}</span>
+      <span style="display:flex;gap:6px;flex-wrap:wrap;">
+        {%- for numero in (1..paginator.total_pages) -%}
+          {%- if numero == paginator.page -%}
+            <strong aria-current="page" style="padding:2px 9px;border-radius:4px;background:#2a7ae2;color:#fff;">{{ numero }}</strong>
+          {%- elsif numero == 1 -%}
+            <a href="{{ "/" | relative_url }}" style="padding:2px 9px;">{{ numero }}</a>
+          {%- else -%}
+            <a href="{{ site.paginate_path | relative_url | replace: ':num', numero }}" style="padding:2px 9px;">{{ numero }}</a>
+          {%- endif -%}
+        {%- endfor -%}
+      </span>
+      <span>{%- if paginator.next_page -%}<a href="{{ paginator.next_page_path | relative_url }}">Mais antigos →</a>{%- endif -%}</span>
+    </nav>
+    {%- endif %}
 
     <p class="rss-subscribe">Assine <a href="{{ "/feed.xml" | relative_url }}">via RSS</a></p>
   {%- endif -%}
