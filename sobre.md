@@ -2,14 +2,16 @@
 layout: page
 title: Sobre mim
 permalink: /sobre.html
-description: "Quem é Gustavo Kennedy Renkel: trabalho na Accenture Brasil e na Overall.Cloud, contribuições open source e as tecnologias com que trabalho."
+description: "Quem é Gustavo Kennedy Renkel: Gerente de Contas na Accenture, atendendo o Mercado Livre na área de Publicidade, com experiência em desenvolvimento, nuvem e DevOps."
 ---
 
 Sou **Gustavo Kennedy Renkel** e escrevo este blog sobre tecnologia, segurança da informação, criptomoedas e desenvolvimento de software.
 
 ## O que faço
 
-Trabalho na [Accenture Brasil](https://www.accenture.com/br-pt) e na [Overall.Cloud](https://overall.cloud). Meu dia a dia passa por desenvolvimento de software, infraestrutura em nuvem e DevOps: do protótipo ao servidor em produção, passando por automação e monitoramento.
+Sou **Gerente de Contas na [Accenture Brasil](https://www.accenture.com/br-pt)**, atendendo o **Mercado Livre** na área de **Publicidade**.
+
+Também atuo na [Overall.Cloud](https://overall.cloud) e tenho experiência em desenvolvimento de software, infraestrutura em nuvem e DevOps: do protótipo ao servidor em produção, passando por automação e monitoramento.
 
 ## Contribuições open source
 
