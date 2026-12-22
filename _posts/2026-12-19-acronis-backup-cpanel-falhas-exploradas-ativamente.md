@@ -1,3 +1,6 @@
+---
+tags: [Segurança]
+---
 # Falhas no plugin Acronis Backup para cPanel e WHM estão sendo exploradas em ataques
 
 Duas vulnerabilidades de escalonamento de privilégios no plugin Acronis Backup para cPanel e WHM passaram a ser exploradas na prática. A CISA, agência de segurança cibernética dos EUA, incluiu as falhas no catálogo de vulnerabilidades exploradas (KEV), e a própria Acronis confirmou "ataques limitados e direcionados". Quem administra servidores de hospedagem Linux com esse plugin precisa atualizar já.

@@ -1,3 +1,6 @@
+---
+tags: [Segurança, Cripto]
+---
 # Falsos GTA VI para PC no GitHub espalham malware que rouba cripto e senhas
 
 Pesquisadores da Huntress identificaram três campanhas distintas que usam o hype em torno do GTA VI para infectar jogadores. Repositórios no GitHub prometem uma versão para PC, instaladores ou "ports" do jogo, mas entregam malware. Um dos payloads, o infostealer REVSTEALER, mira carteiras de criptomoedas e usa a blockchain para esconder seu servidor de comando.

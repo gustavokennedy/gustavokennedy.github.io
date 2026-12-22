@@ -1,0 +1,14 @@
+---
+layout: page
+---
+{%- assign posts = site.tags[page.tag] -%}
+<p>{{ page.description }}</p>
+<p class="post-meta">{{ posts.size }} {% if posts.size == 1 %}post{% else %}posts{% endif %} · <a href="{{ '/assuntos.html' | relative_url }}">ver todos os assuntos</a></p>
+<ul class="post-list">
+  {%- for post in posts %}
+  <li>
+    <span class="post-meta">{{ post.date | date: site.minima.date_format }}</span>
+    <h3><a class="post-link" href="{{ post.url | relative_url }}">{{ post.title | escape }}</a></h3>
+  </li>
+  {%- endfor %}
+</ul>

@@ -1,0 +1,19 @@
+# Assuntos do blog. "slug" vira o endereço da página (/assunto/<slug>.html).
+Segurança:
+  slug: seguranca
+  descricao: "Ataques, vulnerabilidades, malware e vazamentos: o que aconteceu e como se proteger."
+Cripto:
+  slug: cripto
+  descricao: "Criptomoedas, exchanges, golpes e segurança no ecossistema cripto."
+Desenvolvimento:
+  slug: desenvolvimento
+  descricao: "Desenvolvimento de software, Go, Node.js, ferramentas e experiência do desenvolvedor."
+IA:
+  slug: ia
+  descricao: "Inteligência artificial: modelos, investimentos e riscos de segurança."
+Tecnologia:
+  slug: tecnologia
+  descricao: "Notícias e curiosidades do mercado de tecnologia."
+Investimentos:
+  slug: investimentos
+  descricao: "Minha estratégia de investimentos e o acompanhamento mês a mês."

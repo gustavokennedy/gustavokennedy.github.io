@@ -1,3 +1,6 @@
+---
+tags: [Segurança]
+---
 # Hackers afirmam ter roubado dados da AMD. A empresa está investigando
 
 Dados supostamente pertencentes à AMD foram colocados à venda em um fórum de hackers. Segundo os invasores, o dump contém informações sobre funcionários da AMD, documentos financeiros e dados confidenciais.

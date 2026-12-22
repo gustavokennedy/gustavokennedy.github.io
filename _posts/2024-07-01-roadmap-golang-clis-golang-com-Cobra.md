@@ -1,7 +1,9 @@
-
+---
+tags: [Desenvolvimento]
+---
 # Roadmap Golang: CLIs em Golang com Cobra
 
-Interfaces de Linha de Comando (CLIs) são ferramentas indispensáveis ​​no mundo da programação e administração de sistemas. Eles permitem que usuários e desenvolvedores interajam com aplicações através do terminal, proporcionando uma forma rápida e eficaz de executar comandos, automatizar tarefas e configurar sistemas. No ecossistema Go, uma das bibliotecas mais populares para a construção de CLIs poderosas e escaláveis ​​é a Cobra.
+Interfaces de Linha de Comando (CLIs) são ferramentas indispensáveis no mundo da programação e administração de sistemas. Eles permitem que usuários e desenvolvedores interajam com aplicações através do terminal, proporcionando uma forma rápida e eficaz de executar comandos, automatizar tarefas e configurar sistemas. No ecossistema Go, uma das bibliotecas mais populares para a construção de CLIs poderosas e escaláveis é a Cobra.
 ## O que é Cobra?
 
 A maneira mais fácil de criar aplicativos CLI em Go é usando o Cobra. Uma equipe do [spf13](https://github.com/spf13) o desenvolveu e está sendo consumido por vários projetos conhecidos como Kubernetes, Hugo e etcd. Cobra tem uma provisão para definir comandos, subcomandos, sinalizadores e argumentos, além de suportar geração automática de documentação e preenchimento automático de shell.

@@ -1,3 +1,6 @@
+---
+tags: [Segurança]
+---
 # Australiano preso por ataque de Wi-Fi Evil Twin a bordo de avião
 
 A Polícia Federal Australiana acusou um homem (o nome do suspeito não foi divulgado) que realizou ataques Evil Twin em vários voos domésticos e nos aeroportos de Perth, Melbourne e Adelaide. Dessa forma, ele “sequestrou” o e-mail de outra pessoa e coletou credenciais nas redes sociais.

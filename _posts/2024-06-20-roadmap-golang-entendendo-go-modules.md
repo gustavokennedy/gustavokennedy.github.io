@@ -1,4 +1,6 @@
-
+---
+tags: [Desenvolvimento]
+---
 # Roadmap Golang: Go Modules
 
 Primeiro, precisamos entender que o Go Modules é um sistema de gerenciamento de dependências introduzido na linguagem de programação Go a partir da versão 1.11. Ele permite que desenvolvedores gerenciem versões de pacotes de maneira mais eficiente, além de proporcionar um ambiente de desenvolvimento mais consistente.

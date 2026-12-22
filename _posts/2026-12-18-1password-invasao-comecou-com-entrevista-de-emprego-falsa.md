@@ -1,3 +1,6 @@
+---
+tags: [Segurança]
+---
 # Invasão à 1Password começou com uma entrevista de emprego falsa
 
 A 1Password divulgou os relatórios de causa raiz do incidente de novembro, e o caminho do ataque chama atenção. Segundo o The Hacker News, tudo começou com um recrutador falso no LinkedIn que enviou um desafio de código a um desenvolvedor da empresa. A partir desse desafio, o invasor roubou um token do GitHub, publicou código sem revisão num serviço de backend de produção e exportou registros de contas de clientes. A empresa afirma que os cofres criptografados e as chaves que os protegem não foram acessados.

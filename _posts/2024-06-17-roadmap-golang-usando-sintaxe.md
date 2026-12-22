@@ -1,3 +1,6 @@
+---
+tags: [Desenvolvimento]
+---
 # Roadmap Golang: Sintaxe
 
 Olá a todos! Quero compartilhar com vocês um pouco da sintaxe Golang neste conteúdo. Vamos aprender?

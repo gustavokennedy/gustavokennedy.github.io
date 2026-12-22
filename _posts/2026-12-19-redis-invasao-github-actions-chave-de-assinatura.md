@@ -1,10 +1,8 @@
 ---
 description: "A Redis informou ter sofrido um ataque à sua infraestrutura de desenvolvimento e entrega de software."
+tags: [Segurança, Desenvolvimento]
 ---
 # Redis sofre invasão na infraestrutura de build e tem chave de assinatura de pacotes roubada
-
-![](https://xakep.ru/wp-content/uploads/2026/12/588410/Redis_Attack-850x491.jpg)
-
 A Redis informou ter sofrido um ataque à sua infraestrutura de desenvolvimento e entrega de software. Segundo a matéria do portal Xakep, que cita o comunicado da empresa e análises da StepSecurity e da Aikido, os invasores roubaram credenciais, a chave privada usada para assinar pacotes do repositório APT e cerca de 8,4 MB de dados de backups de 26 bancos de dados de clientes.
 
 ## O que aconteceu

@@ -1,4 +1,6 @@
-
+---
+tags: [Desenvolvimento]
+---
 # Roadmap Golang: Type Casting e Type Inference no Golang
 
 Duas características fundamentais da manipulação de tipos em Go são o **Type Casting (conversão de tipo)** e o **Type Inference (inferência de tipo)**. Vou mostrar elas em detalhes, com exemplos práticos para ilustrar como e quando usá-las.

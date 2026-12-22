@@ -1,9 +1,8 @@
 ---
 description: "Uma organização governamental não identificada de alto perfil no Sudeste Asiático emergiu como alvo de uma operação de espionagem cibernética \"complexa e de longa duração\" patrocinada pelo Estado..."
+tags: [Segurança]
 ---
-![Espionagem cibernética apoiada pelo Estado chinês tem como alvo o governo do sudeste asiático](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiM4DNz5tdSeHXIrC4JzPseSDf7tBvSPRxTJEhfQBaB6UsWf38cZ-w0PU9vPd6nMbj_6RwwEdkL9okCR5gHLaMZpmu4pykUKVxLbMMl_9FGVkeLEIQS-LN0wtozjKVhxOJ2GHSBecros2GEWKkPkMI0y2O7XGIcBzj49565q8B6a6Ii9Lyd_9CHg7PDKNW7/s728-rw-e365/net.png)
-
-## Espionagem cibernética apoiada pelo Estado chinês tem como alvo o governo do sudeste asiático
+## Espionagem cibernética apoiada pelo Estado chinês tem como alvo o governo do Sudeste Asiático
 
 Uma organização governamental não identificada de alto perfil no Sudeste Asiático emergiu como alvo de uma operação de espionagem cibernética "complexa e de longa duração" patrocinada pelo Estado chinês, codinome Crimson Palace .
 
@@ -21,9 +20,6 @@ Cluster Charlie (março de 2023 - abril de 2024), que se sobrepõe ao Earth Long
 A Sophos avaliou que esses grupos de atividades sobrepostas provavelmente faziam parte de uma campanha coordenada orquestrada sob a direção de uma única organização.
 
 O ataque é notável pelo uso de malware não documentado como PocoProxy, bem como uma versão atualizada do EAGERBEE , junto com outras famílias de malware conhecidas como NUPAKAGE , PowHeartBeat , RUDEBIRD, DOWNTOWN (PhantomNet) e EtherealGh0st (também conhecido como CCoreDoor).
-
-![Imagem Clusters](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiA_py7aOIEYJEEj5Pk_3lxqQrO9mak9gNpKGql3pK6ggDzH1rLsRulCX1C6-mD-scdFLkVIlShrpwmAbzMl24a3VWE2jGpRkPEb1LcBPcUn5DemYXSKb6NgDTZMtRaqzC96rl62kV1vtFl5TzDbrg8fML1hY080zvLFnIDVLRKg4a6ot7nTkwzce6LpExV/s728-rw-e365/cluster.png)
-
 Outras características da campanha incluem o uso extensivo de carregamento lateral de DLL e táticas incomuns para permanecer fora do radar.
 
 “Os atores da ameaça aproveitaram muitas novas técnicas de evasão, como sobrescrever DLL na memória para desconectar o processo do agente AV Sophos do kernel, abusar do software AV para carregamento lateral e usar várias técnicas para testar os métodos mais eficientes e evasivos de execução de suas cargas. ", disseram os pesquisadores.

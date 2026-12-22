@@ -1,0 +1,24 @@
+{%- comment -%} Até 3 posts mais recentes que compartilham algum assunto com este post. {%- endcomment -%}
+{%- if page.tags.size > 0 -%}
+  {%- assign encontrados = 0 -%}
+  {%- capture lista -%}
+    {%- for post in site.posts -%}
+      {%- if post.url == page.url -%}{%- continue -%}{%- endif -%}
+      {%- assign comum = false -%}
+      {%- for tag in page.tags -%}
+        {%- if post.tags contains tag -%}{%- assign comum = true -%}{%- break -%}{%- endif -%}
+      {%- endfor -%}
+      {%- if comum -%}
+        <li><a href="{{ post.url | relative_url }}">{{ post.title }}</a> <span class="post-meta">{{ post.date | date: site.minima.date_format }}</span></li>
+        {%- assign encontrados = encontrados | plus: 1 -%}
+        {%- if encontrados >= 3 -%}{%- break -%}{%- endif -%}
+      {%- endif -%}
+    {%- endfor -%}
+  {%- endcapture -%}
+  {%- if encontrados > 0 %}
+<section class="relacionados" style="margin-top:30px;">
+  <h2>Leia também</h2>
+  <ul>{{ lista }}</ul>
+</section>
+  {%- endif -%}
+{%- endif -%}

@@ -1,10 +1,8 @@
 ---
 description: "O Etherscan, um dos explorers de blockchain mais usados do mundo para Ethereum e redes compatíveis com EVM, confirmou em 14 de dezembro de 2026 que atacantes invadiram parte de seus servidores..."
+tags: [Segurança, Cripto]
 ---
 # Etherscan confirma invasão de servidores por falhas recém-reveladas da Microsoft
-
-![](https://xakep.ru/wp-content/uploads/2026/12/588192/Graphite-server-with-an-amber-fissure-850x491.png)
-
 O Etherscan, um dos explorers de blockchain mais usados do mundo para Ethereum e redes compatíveis com EVM, confirmou em 14 de dezembro de 2026 que atacantes invadiram parte de seus servidores explorando duas vulnerabilidades da Microsoft divulgadas poucos dias antes. A investigação ainda está em andamento e vários pontos centrais seguem sem resposta.
 
 ## O que aconteceu

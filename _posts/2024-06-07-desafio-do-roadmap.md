@@ -1,5 +1,7 @@
-![](https://youteam.io/blog/wp-content/uploads/2021/11/Roadmap.png)
-## Estudando Roadmaps (Desafio)
+---
+tags: [Desenvolvimento]
+---
+## Estudando roadmaps (desafio)
 
 Faz alguns anos que tinha começado a me aventurar nos estudos seguindo os roadmaps.
 

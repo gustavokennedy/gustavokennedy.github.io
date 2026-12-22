@@ -1,3 +1,6 @@
+---
+tags: [Segurança, Cripto]
+---
 # GhostBroker e DarkSwordBroker: golpe de investimento falso espalha malware para Android e iPhone contra carteiras cripto
 
 Pesquisadores da ESET descobriram duas famílias de malware móvel até então desconhecidas, o GhostBroker (Android) e o DarkSwordBroker (iOS), distribuídas por uma plataforma de investimentos fraudulenta chamada AuroraEx. A campanha é avaliada como um golpe do tipo "pig butchering" (romance baiting), em que a vítima é atraída a investir e depois não consegue sacar o dinheiro. No iPhone, o alvo são dados de mais de 150 aplicativos de carteira de criptomoedas.

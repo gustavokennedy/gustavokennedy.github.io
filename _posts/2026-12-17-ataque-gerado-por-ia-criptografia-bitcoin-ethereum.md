@@ -1,3 +1,6 @@
+---
+tags: [Cripto, IA, Segurança]
+---
 # Ataque gerado por IA contra a criptografia de Bitcoin e Ethereum vira público, mas ainda é impraticável
 
 Um pesquisador da Universidade de Tsinghua publicou um artigo, escrito em grande parte por IA, que afirma ter encontrado um algoritmo clássico (sem computador quântico) para quebrar a matemática que protege as chaves privadas de Bitcoin e Ethereum. Por enquanto, nenhuma carteira corre risco imediato: o método não é mais rápido que os ataques conhecidos e não foi verificado de ponta a ponta. Mesmo assim, o episódio chega em meio a alertas da Fundação Ethereum e acelera a discussão sobre criptografia pós-quântica.

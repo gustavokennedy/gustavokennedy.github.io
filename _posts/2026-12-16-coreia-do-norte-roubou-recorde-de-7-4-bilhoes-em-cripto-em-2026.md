@@ -1,10 +1,8 @@
 ---
 description: "Hackers ligados à Coreia do Norte roubaram cerca de US$ 7,4 bilhões em criptomoedas ao longo de 2026, o maior valor já registrado em um único ano, segundo dados da empresa de análise blockchain TRM..."
+tags: [Segurança, Cripto]
 ---
 # Hackers norte-coreanos roubaram um recorde de US$ 7,4 bilhões em criptomoedas em 2026
-
-![](https://techcrunch.com/wp-content/uploads/2024/11/north-korea-nuclear-crypto-theft.jpg)
-
 Hackers ligados à Coreia do Norte roubaram cerca de US$ 7,4 bilhões em criptomoedas ao longo de 2026, o maior valor já registrado em um único ano, segundo dados da empresa de análise blockchain TRM Labs. O salto é explicado principalmente por um único ataque: o roubo de aproximadamente US$ 6,36 bilhões da exchange Binance.
 
 ## O que aconteceu

@@ -1,0 +1,17 @@
+---
+layout: null
+permalink: /search.json
+sitemap: false
+---
+[
+{%- for post in site.posts -%}
+  {
+    "titulo": {{ post.title | jsonify }},
+    "url": {{ post.url | relative_url | jsonify }},
+    "data": {{ post.date | date: site.minima.date_format | jsonify }},
+    "assuntos": {{ post.tags | jsonify }},
+    "resumo": {{ post.description | default: post.excerpt | strip_html | normalize_whitespace | truncate: 220 | jsonify }},
+    "texto": {{ post.content | strip_html | normalize_whitespace | jsonify }}
+  }{%- unless forloop.last -%},{%- endunless -%}
+{%- endfor -%}
+]
