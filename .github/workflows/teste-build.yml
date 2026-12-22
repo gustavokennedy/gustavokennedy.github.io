@@ -1,0 +1,30 @@
+name: teste-build
+on:
+  push:
+    branches: [teste/build-melhorias]
+permissions:
+  contents: write
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/jekyll-build-pages@v1
+        with:
+          source: ./
+          destination: ./_site
+      - name: Confere o hash SRI do Chart.js no jsDelivr
+        run: |
+          sudo chown -R "$(id -u)" _site
+          echo "sha384-$(curl -sL https://cdn.jsdelivr.net/npm/chart.js@4.4.7/dist/chart.umd.js | openssl dgst -sha384 -binary | openssl base64 -A)" > _site/teste-sri.txt
+          cat _site/teste-sri.txt
+      - name: Publica o _site gerado numa branch de teste
+        run: |
+          sudo chown -R "$(id -u)" _site
+          cd _site
+          git init -q -b resultado
+          git config user.name "teste-build"
+          git config user.email "teste-build@users.noreply.github.com"
+          git add -A
+          git commit -q -m "Resultado do build de teste"
+          git push -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" resultado:teste/build-resultado
