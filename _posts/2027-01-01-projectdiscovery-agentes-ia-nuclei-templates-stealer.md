@@ -33,7 +33,7 @@ Como o Nuclei costuma rodar em pipelines de CI, em servidores de segurança e em
 
 - **Não use a v10.5.6** do `nuclei-templates` até a ProjectDiscovery concluir a limpeza e publicar uma versão confirmada como segura.
 - **Fixe a `nuclei-action` em um commit específico** (hash), em vez de uma tag móvel ou branch.
-- Se sua pipeline baixou essa release, **trate as credenciais acessíveis àquele ambiente como comprometidas**: rotacione tokens de nuvem, de Kubernetes, de GitHub e demais segredos em variáveis de ambiente. Gal Nagli, do Google, alertou que o vazamento deve ser levado a sério mesmo com o ritmo da resposta.
+- Se sua pipeline baixou essa release, **trate as credenciais acessíveis àquele ambiente como comprometidas**: rotacione tokens de nuvem, de Kubernetes, de GitHub e demais segredos em variáveis de ambiente. Gal Nagli, do Google, disse que o vazamento deve ser levado a sério e que as credenciais exfiltradas precisam ser rotacionadas.
 - Procure nos logs de saída de rede por conexões para domínios `oast.pro` a partir de runners e hosts que rodam o Nuclei.
 - Revise seus próprios workflows: evite `pull_request_target` com checkout de código de terceiros, limite as permissões do `GITHUB_TOKEN` e mantenha segredos fora de jobs disparados por contas externas.
 - Dê a agentes de IA apenas permissões mínimas e separe ambientes de teste ofensivo dos repositórios públicos reais.
